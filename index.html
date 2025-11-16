@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de Despesas Pessoais</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>💰 Controle de Despesas Pessoais</h1>
+
+  <div class="container">
+    <div class="form">
+      <input type="text" id="descricao" placeholder="Descrição">
+      <input type="number" id="valor" placeholder="Valor (R$)">
+      <select id="tipo">
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+      </select>
+      <select id="categoria">
+        <option value="geral">Geral</option>
+        <option value="alimentacao">Alimentação</option>
+        <option value="transporte">Transporte</option>
+        <option value="lazer">Lazer</option>
+        <option value="moradia">Moradia</option>
+        <option value="outros">Outros</option>
+      </select>
+      <button id="adicionar">Adicionar</button>
+      <button id="exportar">Exportar CSV</button>
+    </div>
+
+    <div class="filtro">
+      <h3>Filtrar por categoria:</h3>
+      <select id="filtroCategoria">
+        <option value="todas">Todas</option>
+        <option value="geral">Geral</option>
+        <option value="alimentacao">Alimentação</option>
+        <option value="transporte">Transporte</option>
+        <option value="lazer">Lazer</option>
+        <option value="moradia">Moradia</option>
+        <option value="outros">Outros</option>
+      </select>
+    </div>
+
+    <h2>Transações</h2>
+    <ul id="lista"></ul>
+
+    <h2>Saldo Total: <span id="saldo">R$ 0,00</span></h2>
+
+    <div class="graficos">
+      <h2>Resumo Gráfico</h2>
+      <canvas id="graficoPizza"></canvas>
+      <canvas id="graficoLinha"></canvas>
+    <
+
+   </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
